@@ -24,4 +24,8 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+## Database
+|  |
+| ------- |
+| [0196-delete-duplicate-emails](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0196-delete-duplicate-emails) |
 <!---LeetCode Topics End-->
