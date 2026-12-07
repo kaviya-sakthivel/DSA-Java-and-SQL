@@ -28,4 +28,12 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0196-delete-duplicate-emails](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0196-delete-duplicate-emails) |
+## Array
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
+## Hash Table
+|  |
+| ------- |
+| [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 <!---LeetCode Topics End-->
