@@ -16,6 +16,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0206-reverse-linked-list) |
 ## Math
 |  |
@@ -25,6 +26,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+| [0021-merge-two-sorted-lists](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0206-reverse-linked-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0206-reverse-linked-list) |
 ## Database
 |  |
