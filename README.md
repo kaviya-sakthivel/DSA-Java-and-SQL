@@ -33,6 +33,7 @@ More solutions will be added as I continue learning. 🚀
 ## Database
 |  |
 | ------- |
+| [0175-combine-two-tables](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0175-combine-two-tables) |
 | [0196-delete-duplicate-emails](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0196-delete-duplicate-emails) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 ## Array
