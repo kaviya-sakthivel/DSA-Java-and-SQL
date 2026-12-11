@@ -17,6 +17,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0206-reverse-linked-list) |
 ## Math
 |  |
@@ -27,6 +28,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
 | [0021-merge-two-sorted-lists](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0021-merge-two-sorted-lists) |
+| [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0206-reverse-linked-list) |
 ## Database
 |  |
@@ -41,4 +43,12 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
+## Two Pointers
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
+## Stack
+|  |
+| ------- |
+| [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 <!---LeetCode Topics End-->
