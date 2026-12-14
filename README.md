@@ -23,6 +23,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
+| [0009-palindrome-number](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0009-palindrome-number) |
 ## Recursion
 |  |
 | ------- |
