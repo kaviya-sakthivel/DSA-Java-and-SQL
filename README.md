@@ -47,6 +47,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
+| [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 ## Hash Table
 |  |
 | ------- |
@@ -54,6 +55,7 @@ More solutions will be added as I continue learning. 🚀
 ## Two Pointers
 |  |
 | ------- |
+| [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Stack
@@ -64,4 +66,8 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
+## Sorting
+|  |
+| ------- |
+| [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 <!---LeetCode Topics End-->
