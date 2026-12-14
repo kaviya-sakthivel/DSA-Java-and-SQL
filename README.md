@@ -37,6 +37,7 @@ More solutions will be added as I continue learning. 🚀
 | [0175-combine-two-tables](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0175-combine-two-tables) |
 | [0176-second-highest-salary](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0176-second-highest-salary) |
 | [0177-nth-highest-salary](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0177-nth-highest-salary) |
+| [0178-rank-scores](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0178-rank-scores) |
 | [0196-delete-duplicate-emails](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0196-delete-duplicate-emails) |
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 ## Array
