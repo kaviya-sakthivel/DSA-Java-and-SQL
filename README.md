@@ -62,9 +62,11 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String
 |  |
 | ------- |
+| [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
