@@ -24,6 +24,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0009-palindrome-number) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Recursion
 |  |
 | ------- |
@@ -48,6 +49,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 ## Hash Table
 |  |
 | ------- |
@@ -62,6 +64,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
+| [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String
 |  |
