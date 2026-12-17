@@ -25,6 +25,7 @@ More solutions will be added as I continue learning. 🚀
 | [0002-add-two-numbers](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0002-add-two-numbers) |
 | [0009-palindrome-number](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 ## Recursion
 |  |
 | ------- |
@@ -65,10 +66,12 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 ## String
 |  |
 | ------- |
+| [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
