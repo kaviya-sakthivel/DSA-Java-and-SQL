@@ -51,6 +51,7 @@ More solutions will be added as I continue learning. 🚀
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
+| [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
 | ------- |
@@ -68,6 +69,7 @@ More solutions will be added as I continue learning. 🚀
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## String
 |  |
 | ------- |
@@ -78,4 +80,8 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
+## Monotonic Stack
+|  |
+| ------- |
+| [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 <!---LeetCode Topics End-->
