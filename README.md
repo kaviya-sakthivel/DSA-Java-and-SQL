@@ -75,6 +75,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -84,4 +85,8 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
+## Dynamic Programming
+|  |
+| ------- |
+| [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 <!---LeetCode Topics End-->
