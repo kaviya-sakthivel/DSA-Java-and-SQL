@@ -69,6 +69,7 @@ More solutions will be added as I continue learning. 🚀
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
+| [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## String
@@ -92,4 +93,12 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2262-total-appeal-of-a-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2262-total-appeal-of-a-string) |
+## Design
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
+## Queue
+|  |
+| ------- |
+| [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 <!---LeetCode Topics End-->
