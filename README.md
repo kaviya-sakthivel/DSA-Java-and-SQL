@@ -56,6 +56,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
+| [2262-total-appeal-of-a-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2262-total-appeal-of-a-string) |
 ## Two Pointers
 |  |
 | ------- |
@@ -76,6 +77,7 @@ More solutions will be added as I continue learning. 🚀
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2262-total-appeal-of-a-string) |
 | [3983-subsequence-after-one-replacement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3983-subsequence-after-one-replacement) |
 ## Sorting
 |  |
@@ -89,4 +91,5 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
+| [2262-total-appeal-of-a-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2262-total-appeal-of-a-string) |
 <!---LeetCode Topics End-->
