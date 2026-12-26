@@ -26,6 +26,7 @@ More solutions will be added as I continue learning. 🚀
 | [0009-palindrome-number](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0009-palindrome-number) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Recursion
 |  |
 | ------- |
@@ -33,6 +34,7 @@ More solutions will be added as I continue learning. 🚀
 | [0021-merge-two-sorted-lists](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0021-merge-two-sorted-lists) |
 | [0143-reorder-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0143-reorder-list) |
 | [0206-reverse-linked-list](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0206-reverse-linked-list) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Database
 |  |
 | ------- |
@@ -53,6 +55,7 @@ More solutions will be added as I continue learning. 🚀
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
@@ -107,9 +110,11 @@ More solutions will be added as I continue learning. 🚀
 | [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 ## Simulation
 |  |
 | ------- |
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+| [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 <!---LeetCode Topics End-->
