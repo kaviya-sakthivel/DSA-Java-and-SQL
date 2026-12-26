@@ -56,6 +56,7 @@ More solutions will be added as I continue learning. 🚀
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1929-concatenation-of-array](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1929-concatenation-of-array) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 | [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
@@ -120,5 +121,6 @@ More solutions will be added as I continue learning. 🚀
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [1929-concatenation-of-array](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
