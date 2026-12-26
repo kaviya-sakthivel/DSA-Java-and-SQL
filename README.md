@@ -54,6 +54,7 @@ More solutions will be added as I continue learning. 🚀
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
+| [1470-shuffle-the-array](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1470-shuffle-the-array) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1929-concatenation-of-array) |
