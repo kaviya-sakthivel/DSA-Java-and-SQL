@@ -51,6 +51,7 @@ More solutions will be added as I continue learning. 🚀
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
 |  |
@@ -71,6 +72,7 @@ More solutions will be added as I continue learning. 🚀
 | [0227-basic-calculator-ii](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0227-basic-calculator-ii) |
 | [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## String
 |  |
@@ -101,4 +103,9 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
+## Simulation
+|  |
+| ------- |
+| [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
