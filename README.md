@@ -51,6 +51,7 @@ More solutions will be added as I continue learning. 🚀
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
 ## Hash Table
@@ -86,6 +87,7 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -103,9 +105,11 @@ More solutions will be added as I continue learning. 🚀
 |  |
 | ------- |
 | [0232-implement-queue-using-stacks](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0232-implement-queue-using-stacks) |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 ## Simulation
 |  |
 | ------- |
+| [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 <!---LeetCode Topics End-->
