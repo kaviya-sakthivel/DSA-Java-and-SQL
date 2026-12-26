@@ -57,11 +57,13 @@ More solutions will be added as I continue learning. 🚀
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [2104-sum-of-subarray-ranges](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2104-sum-of-subarray-ranges) |
+| [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 ## Hash Table
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0001-two-sum) |
 | [2262-total-appeal-of-a-string](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/2262-total-appeal-of-a-string) |
+| [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 ## Two Pointers
 |  |
 | ------- |
@@ -91,6 +93,7 @@ More solutions will be added as I continue learning. 🚀
 | ------- |
 | [0015-3sum](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0015-3sum) |
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
+| [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -117,4 +120,5 @@ More solutions will be added as I continue learning. 🚀
 | [0950-reveal-cards-in-increasing-order](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0950-reveal-cards-in-increasing-order) |
 | [1700-number-of-students-unable-to-eat-lunch](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1700-number-of-students-unable-to-eat-lunch) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
 <!---LeetCode Topics End-->
