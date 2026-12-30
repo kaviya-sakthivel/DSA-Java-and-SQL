@@ -51,6 +51,7 @@ More solutions will be added as I continue learning. 🚀
 | [0595-big-countries](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0607-sales-person) |
 | [0608-tree-node](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0608-tree-node) |
+| [0610-triangle-judgement](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0610-triangle-judgement) |
 ## Array
 |  |
 | ------- |
