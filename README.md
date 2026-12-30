@@ -50,6 +50,7 @@ More solutions will be added as I continue learning. 🚀
 | [0586-customer-placing-the-largest-number-of-orders](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0586-customer-placing-the-largest-number-of-orders) |
 | [0595-big-countries](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0595-big-countries) |
 | [0607-sales-person](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0607-sales-person) |
+| [0608-tree-node](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/0608-tree-node) |
 ## Array
 |  |
 | ------- |
