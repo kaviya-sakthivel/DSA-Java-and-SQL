@@ -131,4 +131,8 @@ More solutions will be added as I continue learning. 🚀
 | [1823-find-the-winner-of-the-circular-game](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1823-find-the-winner-of-the-circular-game) |
 | [1929-concatenation-of-array](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1929-concatenation-of-array) |
 | [3842-toggle-light-bulbs](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/3842-toggle-light-bulbs) |
+## Graph Theory
+|  |
+| ------- |
+| [1791-find-center-of-star-graph](https://github.com/kaviya-sakthivel/DSA-Java/tree/master/1791-find-center-of-star-graph) |
 <!---LeetCode Topics End-->
